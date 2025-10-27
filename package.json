@@ -1,0 +1,35 @@
+{
+    "name": "pr",
+    "version": "1.0.0",
+    "description": "Prisma Accelerate test project",
+    "type": "module",
+    "main": "src/server.js",
+    "scripts": {
+        "dev": "node src/server.js",
+        "test:db": "node src/prisma-test.js",
+        "prisma:generate": "npx prisma generate",
+        "prisma:migrate": "npx prisma migrate dev --name init",
+        "start": "node src/server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@prisma/client": "^6.17.0",
+        "@prisma/extension-accelerate": "^2.0.2",
+        "axios": "^1.13.0",
+        "bcrypt": "^6.0.0",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "express-rate-limit": "^8.1.0",
+        "helmet": "^8.1.0",
+        "jsonwebtoken": "^9.0.2",
+        "react-router-dom": "^7.9.4",
+        "xss": "^1.0.15",
+        "zod": "^4.1.12"
+    },
+    "devDependencies": {
+        "prisma": "^6.17.0"
+    }
+}
